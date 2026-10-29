@@ -6,7 +6,7 @@
 # dates réelles dans le sitemap, liens vers les pages distributeur depuis l'accueil.
 import hashlib
 
-TODAY = '2026-10-21'
+TODAY = '2026-10-29'
 LINKEDIN_CO = 'https://www.linkedin.com/company/leadr-ch/'
 
 # ---------------------------------------------------------------- adresses allemandes (m : adresses traduites)
@@ -259,14 +259,14 @@ ARTICLES = [
                 'en': 'Options, legal structures, mistakes to avoid and how to choose the right partner.'},
          pub='2026-09-09', mod='2026-10-02', date='2 octobre 2026', og='og-guide-implantation.png'),
     dict(slug='vendre-en-suisse-tva-douane.html', md='vendre-en-suisse-tva-douane.md', lang='fr', dir='ch',
-         title='Vendre en Suisse depuis la France : TVA et douane, guide 2026 · Leadr',
-         h1='Vendre en Suisse depuis la France : TVA, douane et assujettissement',
-         desc='Vendre en Suisse depuis la France en 2026 : droits de douane, TVA suisse à l\'importation, seuil d\'inscription et représentant fiscal. Guide par Leadr.',
-         card={'fr': 'TVA et douane en Suisse', 'de': 'Mehrwertsteuer und Zoll in der Schweiz', 'en': 'Swiss VAT and customs'},
+         title='Exporter vers la Suisse : TVA et dédouanement, guide 2026 · Leadr',
+         h1='Exporter vers la Suisse depuis la France : TVA, dédouanement et assujettissement',
+         desc='Exporter vers la Suisse depuis la France en 2026 : dédouanement, TVA suisse à l\'importation, seuil d\'inscription et représentant fiscal. Guide par Leadr.',
+         card={'fr': 'Exporter vers la Suisse : TVA et douane', 'de': 'Export in die Schweiz: Mehrwertsteuer und Zoll', 'en': 'Exporting to Switzerland: VAT and customs'},
          short={'fr': 'Douane, TVA à l\'importation, inscription à la TVA suisse et représentant fiscal : ce qu\'il faut régler avant la première offre.',
                 'de': 'Zoll, Einfuhrsteuer, Schweizer Mehrwertsteuerpflicht und Fiskalvertreter: was vor dem ersten Angebot geklärt sein muss.',
                 'en': 'Customs, import VAT, Swiss VAT registration and tax representative: what to settle before the first quote.'},
-         pub=TODAY, mod=TODAY, date='21 octobre 2026', og='og-guide-tva-douane.png'),
+         pub='2026-10-21', mod=TODAY, date='29 octobre 2026', og='og-guide-tva-douane.png'),
     dict(slug='prospection-externalisee-suisse.html', md='prospection-externalisee-suisse.md', lang='fr', dir='ch',
          title='Prospection externalisée en Suisse : guide 2026 · Leadr',
          h1='Prospection externalisée en Suisse : comment choisir le bon prestataire',
@@ -277,9 +277,9 @@ ARTICLES = [
                 'en': 'When to choose it, what it costs and how to pick the right provider.'},
          pub='2026-09-10', mod='2026-10-02', date='2 octobre 2026', og='og-guide-prospection.png'),
     dict(slug='marketing-externalise-suisse.html', md='marketing-externalise-suisse.md', lang='fr', dir='ch',
-         title='Marketing externalisé pour la Suisse : guide 2026 · Leadr',
+         title='Marketing externalisé pour PME : adapter son marketing à la Suisse · Leadr',
          h1='Marketing externalisé : comment adapter sa marque au marché suisse',
-         desc='Marketing externalisé pour se développer en Suisse en 2026 : comment adapter sa marque, son site et son discours au marché suisse. Guide par Leadr.',
+         desc='Marketing externalisé pour PME : ce qu\'il faut confier, combien cela coûte et comment adapter sa marque et son discours au marché suisse. Guide 2026.',
          card={'fr': 'Marketing externalisé', 'de': 'Ausgelagertes Marketing', 'en': 'Outsourced marketing'},
          short={'fr': 'Adapter sa marque, son site et son discours au marché suisse, sans simple traduction.',
                 'de': 'Marke, Website und Argumentation an den Schweizer Markt anpassen, nicht nur übersetzen.',
@@ -293,7 +293,7 @@ ARTICLES = [
          short={'fr': 'Pour les entreprises suisses : vendre sans filiale, douane, TVA, détachement, puis succursale ou SAS.',
                 'de': 'Für Schweizer Unternehmen: Verkauf ohne Tochter, Zoll, Mehrwertsteuer, Entsendung, dann Zweigniederlassung oder SAS.',
                 'en': 'For Swiss companies: selling without a subsidiary, customs, VAT, posting staff, then branch or SAS.'},
-         pub=TODAY, mod=TODAY, date='21 octobre 2026', og='og-guide-france.png'),
+         pub='2026-10-21', mod='2026-10-21', date='21 octobre 2026', og='og-guide-france.png'),
     dict(slug='markteintritt-frankreich.html', md='markteintritt-frankreich.md', lang='de', dir='fr',
          title='Markteintritt Frankreich: Leitfaden 2026 für Schweizer KMU · Leadr',
          h1='Markteintritt Frankreich: Leitfaden 2026 für Schweizer KMU',
@@ -302,7 +302,7 @@ ARTICLES = [
          short={'fr': 'Le guide écrit pour les entreprises de Suisse alémanique qui visent la France.',
                 'de': 'Vertriebswege, Zoll, Mehrwertsteuer, Entsendung und Gesellschaftsgründung: der Leitfaden für Schweizer KMU.',
                 'en': 'Our guide for German-speaking Swiss companies targeting France.'},
-         pub=TODAY, mod=TODAY, date='21. Oktober 2026', og='og-guide-markteintritt.png'),
+         pub='2026-10-21', mod='2026-10-21', date='21. Oktober 2026', og='og-guide-markteintritt.png'),
 ]
 ART = {a['slug']: a for a in ARTICLES}
 FR_ONLY = {a['slug'] for a in ARTICLES if a['lang'] == 'fr'}
@@ -491,6 +491,33 @@ def finish(doc, slug, lg):
     doc = doc.replace('</head>', seo_ld(slug, lg, doc) + '\n</head>', 1)
     return keep_hyphen_words(doc)
 
+# ---------------------------------------------------------------- v2.32 : gains rapides SEO (29 oct. 2026)
+PAGES['vers-la-suisse.html']['title'] = T(
+    'Développement commercial en Suisse pour entreprises françaises · Leadr',
+    'Vertriebsaufbau in der Schweiz für französische Unternehmen · Leadr',
+    'Business development in Switzerland for French companies · Leadr')
+_old_lead = '26 cantons, quatre langues nationales, des acheteurs exigeants qui choisissent lentement et restent fidèles longtemps. Leadr est votre antenne sur le marché suisse : les codes, les règles et les bonnes portes.'
+_new_lead = T('26 cantons, quatre langues nationales, des acheteurs exigeants qui choisissent lentement et restent fidèles longtemps. Leadr prend en charge votre développement commercial en Suisse : les codes, les règles et les bonnes portes.',
+    '26 Kantone, vier Landessprachen, anspruchsvolle Einkäufer, die sich Zeit lassen und dafür lange treu bleiben. Leadr übernimmt Ihren Vertriebsaufbau in der Schweiz: Wir kennen die Gepflogenheiten, die Regeln und die richtigen Türen.',
+    '26 cantons, four national languages, demanding buyers who take their time to choose and then stay loyal for years. Leadr takes charge of your business development in Switzerland: we know the unwritten rules, the written ones and the right doors to knock on.')
+_b = PAGES['vers-la-suisse.html']['body']
+_i = next(k for k, x in enumerate(_b) if _old_lead in x)
+_b[_i] = _b[_i].replace(_old_lead, _new_lead, 1)
+_link = T('Exporter vers la Suisse : notre guide TVA et dédouanement',
+          'Export in die Schweiz: unser Leitfaden zu Mehrwertsteuer und Verzollung (auf Französisch)',
+          'Exporting to Switzerland: our guide to VAT and customs clearance (in French)')
+_i = next(k for k, x in enumerate(_b) if 'Ce qui surprend les entreprises françaises.' in x)
+_x = _b[_i]
+_j = _x.rfind('</div>\n</div></section>')
+_b[_i] = _x[:_j] + f'<p class="link-line"><a href="vendre-en-suisse-tva-douane.html">{_link}</a></p>' + _x[_j:]
+_old_dir = 'Les bons cantons, les bons interlocuteurs et la bonne façon de les approcher.'
+_new_dir = T('Votre développement commercial en Suisse : les bons cantons, les bons interlocuteurs et la bonne façon de les approcher.',
+             'Ihr Vertriebsaufbau in der Schweiz: die richtigen Kantone, die richtigen Ansprechpersonen und der passende Zugang zu ihnen.',
+             'Your business development in Switzerland: the right cantons, the right contacts and the right way to approach them.')
+for _k, _x in enumerate(PAGES['index.html']['body']):
+    if 'class="dirs2"' in _x and _old_dir in _x:
+        PAGES['index.html']['body'][_k] = _x.replace(_old_dir, _new_dir, 1)
+
 # ---------------------------------------------------------------- langues
 for _l in ('de', 'en'):
     TR[_l].update({k: v for k, v in TR_ADD[_l].items() if k not in TR[_l] or True})
@@ -619,7 +646,7 @@ def build():
 # ---------------------------------------------------------------- version des fichiers de style, page 404
 _head_v230 = head
 def head(title, desc, slug):
-    return _head_v230(title, desc, slug).replace('?v=2.30', '?v=2.31')
+    return _head_v230(title, desc, slug).replace('?v=2.30', '?v=2.32')
 _page_404_v230 = page_404
 def page_404():
     global FOOT
