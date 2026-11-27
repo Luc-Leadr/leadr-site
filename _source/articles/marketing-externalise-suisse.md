@@ -65,6 +65,8 @@ Ces recommandations ont été intégrées à la phase de préparation commercial
 
 Ce guide est publié par **Leadr**, société suisse dirigée par **Luc Rohmer**, spécialisée dans l'accompagnement des PME françaises qui cherchent à se développer en Suisse : diagnostic de positionnement, adaptation des contenus et de la vitrine digitale par zone linguistique, préparation commerciale et marketing avant toute activation terrain, mise en relation avec les acteurs économiques des deux pays (CCI France Suisse, réseaux professionnels romands et alémaniques). Leadr intervient en complément de la prospection externalisée et de l'accompagnement à l'implantation, dans la même logique de paliers validés plutôt que d'engagement global sur l'année.
 
+Ses prestations de marketing externalisé, avec leur contenu et leur prix, sont présentées sur la page [Marketing externalisé](marketing-externalise.html) : adaptation au marché suisse, page de vente en .ch et podcast filmé.
+
 ## 7. Questions fréquentes
 
 ### Qu'est-ce que le marketing externalisé exactement ?
@@ -81,7 +83,7 @@ Oui, dans la mesure du possible, même à titre indicatif. Le franc suisse reste
 
 ### Combien coûte un marketing externalisé pour viser la Suisse ?
 
-Les ordres de grandeur observés vont de quelques milliers d'euros pour un diagnostic de positionnement et une adaptation des contenus, à plusieurs milliers d'euros pour une phase de préparation commerciale complète incluant la vitrine digitale. Le montant dépend du secteur, du nombre de zones linguistiques ciblées et du niveau de maturité déjà atteint par l'entreprise.
+Chez Leadr, les prix sont affichés et fixes : CHF 1 900 HT pour l'adaptation au marché suisse, CHF 2 500 HT pour une page de vente en .ch en français et en allemand, et CHF 1 900 HT par épisode de podcast filmé. Une phase de préparation commerciale plus large se dimensionne selon le secteur, le nombre de zones linguistiques ciblées et le niveau de maturité déjà atteint par l'entreprise.
 
 ### Quelle est la différence avec une agence marketing suisse locale ?
 

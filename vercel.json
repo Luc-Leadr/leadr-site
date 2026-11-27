@@ -466,6 +466,106 @@
       "permanent": true
     },
     {
+      "source": "/marketing-externalise",
+      "destination": "/marketing-externalise.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/ausgelagertes-marketing",
+      "destination": "/de/ausgelagertes-marketing.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/marketing-externalise.html",
+      "destination": "/de/ausgelagertes-marketing.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/marketing-externalise",
+      "destination": "/de/ausgelagertes-marketing.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/marketing-externalise",
+      "destination": "/en/marketing-externalise.html",
+      "permanent": true
+    },
+    {
+      "source": "/adaptation-marche-suisse",
+      "destination": "/adaptation-marche-suisse.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/anpassung-schweizer-markt",
+      "destination": "/de/anpassung-schweizer-markt.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/adaptation-marche-suisse.html",
+      "destination": "/de/anpassung-schweizer-markt.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/adaptation-marche-suisse",
+      "destination": "/de/anpassung-schweizer-markt.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/adaptation-marche-suisse",
+      "destination": "/en/adaptation-marche-suisse.html",
+      "permanent": true
+    },
+    {
+      "source": "/page-de-vente-suisse",
+      "destination": "/page-de-vente-suisse.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/verkaufsseite-schweiz",
+      "destination": "/de/verkaufsseite-schweiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/page-de-vente-suisse.html",
+      "destination": "/de/verkaufsseite-schweiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/page-de-vente-suisse",
+      "destination": "/de/verkaufsseite-schweiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/page-de-vente-suisse",
+      "destination": "/en/page-de-vente-suisse.html",
+      "permanent": true
+    },
+    {
+      "source": "/podcast-filme",
+      "destination": "/podcast-filme.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/video-podcast",
+      "destination": "/de/video-podcast.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/podcast-filme.html",
+      "destination": "/de/video-podcast.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/podcast-filme",
+      "destination": "/de/video-podcast.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/podcast-filme",
+      "destination": "/en/podcast-filme.html",
+      "permanent": true
+    },
+    {
       "source": "/de/index.html",
       "destination": "/de/",
       "permanent": true
