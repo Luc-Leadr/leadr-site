@@ -676,3 +676,6 @@ h3{font-weight:600; letter-spacing:-0.005em}
 .intl-hint a{font-weight:700; color:inherit; text-decoration:underline; text-decoration-color:var(--red); text-decoration-thickness:2px; text-underline-offset:4px}
 .form-lang{margin:14px 0 0; color:var(--muted)}
 .row p a{font-weight:700; text-decoration:underline; text-decoration-color:var(--red); text-decoration-thickness:2px; text-underline-offset:4px}
+
+/* v2.39 : quatre directions sur l'accueil anglais et allemand (deux colonnes) */
+@media (min-width:901px){ .dirs2:has(> .dir2:nth-child(4)){grid-template-columns:repeat(2, 1fr)} }
