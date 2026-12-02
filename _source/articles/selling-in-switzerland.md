@@ -14,11 +14,11 @@ A manufacturer based outside Switzerland can sell there without setting up a Swi
 
 ## 1. Why Switzerland is different
 
-**Close to the EU, but outside it.** Switzerland is surrounded by EU countries and closely tied to them through bilateral agreements, but it is neither in the EU, nor in its customs union, nor in its VAT area. For a company used to shipping freely within the EU, every sale to Switzerland is an export followed by an import.
+**Close to the EU, but outside it.** Switzerland is almost entirely surrounded by EU countries and closely tied to them through bilateral agreements, but it is neither in the EU, nor in its customs union, nor in its VAT area. For a company used to shipping freely within the EU, every sale to Switzerland is an export followed by an import.
 
 **Three markets in one.** About 60% of the population speaks German as a main language, about 23% French and about 8% Italian. German-speaking Switzerland, French-speaking Switzerland and Ticino each have their own business networks, media and buying habits. An offer that convinces in Zurich does not necessarily convince in Lausanne, and the reverse is just as true.
 
-**26 cantons.** Federal law sets the framework, but many permits, public tenders and some technical requirements depend on the canton. Starting with a few well-chosen cantons usually works better than addressing "Switzerland" as a whole.
+**26 cantons.** Federal law sets the framework, but many permits, public tenders and some technical requirements depend on the canton. Starting with a few well-chosen cantons usually works better than addressing “Switzerland” as a whole.
 
 **Buyers who choose slowly and stay loyal.** Swiss buyers expect restraint, concrete proof and local references rather than promises. They compare carefully, decide slowly and, once convinced, tend to stay with a supplier for years. A contact they can reach in Switzerland, in their own language, often makes the difference.
 
@@ -29,7 +29,7 @@ A manufacturer based outside Switzerland can sell there without setting up a Swi
 | Route | How it works | Best suited to |
 |---|---|---|
 | Direct sales from abroad | You invoice from your home country, and your Swiss customer imports the goods. | First orders with a small number of known customers. |
-| Swiss distributor | A Swiss company buys your products, stocks them, resells them to its own customers and provides service. | Manufacturers that already sell through distributors, wholesalers or installers at home. |
+| Swiss distributor | A Swiss company buys your products, stocks them, resells them to its own customers and provides after-sales service. | Manufacturers that already sell through distributors, wholesalers or installers at home. |
 | Prospecting by a local partner | A partner adapts your offer, identifies the decision-makers and arranges meetings, without you hiring anyone in Switzerland. | Companies that want qualified meetings before committing to a local team. |
 | Swiss subsidiary or branch | Your own entity in Switzerland, with an address, a bank account and possibly staff. | When sales, stock or staff on the ground justify it. |
 
@@ -39,13 +39,13 @@ These routes can be combined. Many manufacturers start with a few direct sales a
 
 **Customs.** Every shipment to Switzerland is declared to the Federal Office for Customs and Border Security (FOCBS). Since 1 January 2024, Switzerland no longer levies customs duties on industrial products, whatever their country of origin: this applies to goods from the EU as well as from the United States, the United Kingdom or Asia. Agricultural and food products remain subject to duties, sometimes high ones. On the export side, companies in the EU need the usual export declaration and an EORI number, and most use a forwarding agent.
 
-**Import VAT.** Swiss VAT is charged on import, at the standard rate of 8.1% (2.6% for the reduced rate). A proposal to raise the standard rate was rejected by voters on 29 November 2026. Whoever imports pays the import VAT: with "ex works" or "delivered at place" terms, that is your Swiss customer or distributor, who then recovers it. With "delivered duty paid" terms, you are the importer, and you will normally need to be registered for Swiss VAT to recover it.
+**Import VAT.** Swiss VAT is charged on import, at the standard rate of 8.1% (2.6% for the reduced rate). A proposal to raise the standard rate was rejected by voters on 29 November 2026. Whoever imports pays the import VAT: with “ex works” or “delivered at place” terms, that is your Swiss customer or distributor, who then recovers it. With “delivered duty paid” terms, you are the importer, and you will normally need to be registered for Swiss VAT to recover it.
 
 **Swiss VAT registration.** A foreign company must register for Swiss VAT when it carries out taxable supplies in Switzerland and its worldwide turnover reaches CHF 100,000 a year. In practice, the question is not the threshold but the type of supply. Registration is typically required when you:
 
 - deliver equipment with installation, assembly or commissioning at your Swiss customer's site,
 - carry out work on a building or site in Switzerland,
-- import the goods yourself and sell them "delivered duty paid",
+- import the goods yourself and sell them “delivered duty paid”,
 - sell low-value goods to Swiss consumers beyond CHF 100,000 a year.
 
 A simple sale of goods that your Swiss customer clears through customs does not, as a rule, require registration. Services such as consulting, engineering or remote maintenance supplied to Swiss businesses are generally taxed at the customer's end under the reverse-charge mechanism. A company without a seat or permanent establishment in Switzerland cannot register on its own: it must appoint a **tax representative** domiciled in Switzerland, usually a fiduciary firm.
@@ -76,7 +76,7 @@ Foreign manufacturers rarely fail in Switzerland because of their product. They 
 
 **French-speaking Switzerland forgotten.** A launch in Zurich and Basel ignores almost a quarter of the market, and Geneva or Lausanne buyers notice.
 
-**A distributor chosen too quickly.** The first interested company gets exclusivity for the whole country, without targets, and the brand sleeps for years.
+**A distributor chosen too quickly.** The first interested company gets exclusivity for the whole country, without targets, and the brand lies dormant for years.
 
 **Rules checked too late.** A delivery with installation that triggers VAT registration, a technician whose assignment was not notified, instructions available only in English: each mistake costs time and credibility.
 

@@ -1237,6 +1237,7 @@ exec(open('v234.py', encoding='utf-8').read())  # v2.34 : distributeur internati
 exec(open('v235.py', encoding='utf-8').read())  # v2.35 : accueil des entreprises étrangères
 exec(open('v236.py', encoding='utf-8').read())  # v2.36 : guides pour les entreprises étrangères
 exec(open('v237.py', encoding='utf-8').read())  # v2.37 : relecture native allemande
+exec(open('v238.py', encoding='utf-8').read())  # v2.38 : relecture native anglaise
 
 if __name__ == '__main__':
     build()
