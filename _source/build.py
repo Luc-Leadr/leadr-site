@@ -1236,6 +1236,7 @@ exec(open('v233.py', encoding='utf-8').read())  # v2.33 : marketing externalisé
 exec(open('v234.py', encoding='utf-8').read())  # v2.34 : distributeur international, mesure d'audience
 exec(open('v235.py', encoding='utf-8').read())  # v2.35 : accueil des entreprises étrangères
 exec(open('v236.py', encoding='utf-8').read())  # v2.36 : guides pour les entreprises étrangères
+exec(open('v237.py', encoding='utf-8').read())  # v2.37 : relecture native allemande
 
 if __name__ == '__main__':
     build()

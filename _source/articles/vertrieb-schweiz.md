@@ -14,7 +14,7 @@ Ein deutscher Hersteller kann in der Schweiz verkaufen, ohne dort eine Gesellsch
 
 ## 1. Warum die Schweiz anders funktioniert als der deutsche Markt
 
-**Gleiche Sprache, anderer Markt.** In der Deutschschweiz wird Hochdeutsch geschrieben und verstanden, gesprochen wird aber Schweizerdeutsch. Wer mit deutschen Unterlagen, deutschen Preisen und deutschem Auftreten kommt, wird höflich empfangen und bleibt doch ein Anbieter von aussen. Schweizer Einkäufer achten auf Schweizer Referenzen, eine Ansprechperson in der Schweiz und Unterlagen, die ihre Begriffe verwenden: Offerte statt Angebot, Franken statt Euro, Mehrwertsteuer mit Schweizer Nummer.
+**Gleiche Sprache, anderer Markt.** In der Deutschschweiz wird Hochdeutsch geschrieben und verstanden, gesprochen wird aber Schweizerdeutsch. Wer mit deutschen Unterlagen, deutschen Preisen und deutschem Auftreten kommt, wird höflich empfangen und bleibt doch ein Anbieter von aussen. Schweizer Einkäufer achten auf Schweizer Referenzen, eine Ansprechperson in der Schweiz und Unterlagen, die ihre Begriffe verwenden: Offerte statt Angebot, Franken statt Euro, eine Schweizer MWST-Nummer.
 
 **Drei Sprachregionen, nicht eine.** Rund 60 % der Bevölkerung sprechen hauptsächlich Deutsch, rund 23 % Französisch und rund 8 % Italienisch. Die Romandie mit Genf und Lausanne ist ein eigener Markt mit eigenen Netzwerken, und dort wird auf Französisch verkauft. Wer nur die Deutschschweiz bearbeitet, lässt einen Viertel des Marktes liegen.
 

@@ -47,7 +47,7 @@ Diese Wege lassen sich kombinieren. Viele Unternehmen starten mit dem Direktverk
 
 ## 4. Zoll, Mehrwertsteuer und Entsendung: das Wichtigste
 
-**Zoll.** Die Schweiz gehört nicht zur Zollunion der EU. Dank dem Freihandelsabkommen von 1972 gelangen Industrieprodukte mit Schweizer Ursprung zollfrei nach Frankreich, sofern der Ursprung nachgewiesen wird, in der Regel mit einer Ursprungserklärung auf der Rechnung. Produkte mit vielen importierten Komponenten erfüllen die Ursprungsregeln nicht immer: Das lohnt sich vor der ersten Lieferung zu prüfen. Die französische Einfuhrmehrwertsteuer von 20 % fällt in jedem Fall an.
+**Zoll.** Die Schweiz gehört nicht zur Zollunion der EU. Dank dem Freihandelsabkommen von 1972 gelangen Industrieprodukte mit Schweizer Ursprung zollfrei nach Frankreich, sofern der Ursprung nachgewiesen wird, in der Regel mit einer Ursprungserklärung auf der Rechnung. Produkte mit vielen importierten Komponenten erfüllen die Ursprungsregeln nicht immer: Es lohnt sich, das vor der ersten Lieferung zu prüfen. Die französische Einfuhrmehrwertsteuer von 20 % fällt in jedem Fall an.
 
 **Französische Mehrwertsteuer (TVA).** Entscheidend ist, was Sie verkaufen.
 
