@@ -566,6 +566,26 @@
       "permanent": true
     },
     {
+      "source": "/de/markteintritt-schweiz",
+      "destination": "/de/markteintritt-schweiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/international.html",
+      "destination": "/de/markteintritt-schweiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/international",
+      "destination": "/de/markteintritt-schweiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/swiss-market-entry",
+      "destination": "/en/swiss-market-entry.html",
+      "permanent": true
+    },
+    {
       "source": "/de/index.html",
       "destination": "/de/",
       "permanent": true

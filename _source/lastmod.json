@@ -4,23 +4,23 @@
   "date": "2026-11-27"
  },
  "https://www.leadr.ch/de/": {
-  "hash": "ba5cd9fdae6116a9",
-  "date": "2026-11-27"
+  "hash": "c1a71fe4ec0fd71b",
+  "date": "2026-12-02"
  },
  "https://www.leadr.ch/en/": {
-  "hash": "586e080d31bb8e7b",
-  "date": "2026-11-27"
+  "hash": "3efd5f39c8d7df93",
+  "date": "2026-12-02"
  },
  "https://www.leadr.ch/vers-la-suisse.html": {
   "hash": "9cb814c5668696c8",
   "date": "2026-11-27"
  },
  "https://www.leadr.ch/de/in-der-schweiz-verkaufen.html": {
-  "hash": "4135f06d68dc1179",
-  "date": "2026-11-27"
+  "hash": "2cd92f3c418d98e9",
+  "date": "2026-12-02"
  },
  "https://www.leadr.ch/en/vers-la-suisse.html": {
-  "hash": "40fb7565493443f8",
+  "hash": "7e34b67bb3551bd9",
   "date": "2026-12-02"
  },
  "https://www.leadr.ch/vers-la-france.html": {
@@ -144,16 +144,16 @@
   "date": "2026-10-29"
  },
  "https://www.leadr.ch/contact.html": {
-  "hash": "ebd79625ae66574a",
-  "date": "2026-10-21"
+  "hash": "570767c49bd14bbb",
+  "date": "2026-12-02"
  },
  "https://www.leadr.ch/de/kontakt.html": {
-  "hash": "baa4cf2236031cf1",
-  "date": "2026-10-21"
+  "hash": "6965aab7728726f8",
+  "date": "2026-12-02"
  },
  "https://www.leadr.ch/en/contact.html": {
-  "hash": "892d3fdedd9d28b4",
-  "date": "2026-10-21"
+  "hash": "67cad72c4b67e860",
+  "date": "2026-12-02"
  },
  "https://www.leadr.ch/mentions-legales.html": {
   "hash": "5f2e14fe1fb2c9b3",
@@ -196,11 +196,11 @@
   "date": "2026-10-29"
  },
  "https://www.leadr.ch/de/vertriebspartner-schweiz.html": {
-  "hash": "ab93bba50f92ff2e",
+  "hash": "5369cb4c644310c0",
   "date": "2026-12-02"
  },
  "https://www.leadr.ch/en/distributeur-suisse.html": {
-  "hash": "a7081eadeaa121f5",
+  "hash": "cf9383bef7977ca2",
   "date": "2026-12-02"
  },
  "https://www.leadr.ch/distributeur-france.html": {
@@ -274,5 +274,13 @@
  "https://www.leadr.ch/en/podcast-filme.html": {
   "hash": "ff9d24b479af366b",
   "date": "2026-11-27"
+ },
+ "https://www.leadr.ch/de/markteintritt-schweiz.html": {
+  "hash": "eec309f2168e7a86",
+  "date": "2026-12-02"
+ },
+ "https://www.leadr.ch/en/swiss-market-entry.html": {
+  "hash": "ddfc246ed90d5b28",
+  "date": "2026-12-02"
  }
 }
