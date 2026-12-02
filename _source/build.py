@@ -1233,6 +1233,7 @@ def build():
 
 exec(open('v231.py', encoding='utf-8').read())  # v2.31 : SEO double visibilité
 exec(open('v233.py', encoding='utf-8').read())  # v2.33 : marketing externalisé
+exec(open('v234.py', encoding='utf-8').read())  # v2.34 : distributeur international, mesure d'audience
 
 if __name__ == '__main__':
     build()
