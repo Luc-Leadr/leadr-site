@@ -32,7 +32,7 @@ Ce cadre favorable ne supprime pas les formalités. Il les déplace : la questio
 
 ## 3. La TVA suisse : qui la paie, et quand faut-il s'inscrire
 
-La TVA suisse compte trois taux : **8,1 %** pour le taux normal, **2,6 %** pour le taux réduit (alimentation, médicaments, livres notamment) et **3,8 %** pour l'hébergement. Une hausse du taux normal à 8,5 % pour financer la 13e rente AVS est soumise au vote le 29 novembre 2026. Si elle est acceptée, elle pourrait entrer en vigueur début 2028.
+La TVA suisse compte trois taux : **8,1 %** pour le taux normal, **2,6 %** pour le taux réduit (alimentation, médicaments, livres notamment) et **3,8 %** pour l'hébergement. Une hausse du taux normal à 8,5 % pour financer la 13e rente AVS a été rejetée en votation le 29 novembre 2026 : ces taux restent en vigueur.
 
 **Le seuil d'inscription.** Une entreprise étrangère qui réalise des opérations imposables en Suisse doit s'inscrire à la TVA suisse dès que son chiffre d'affaires annuel atteint 100'000 francs. Ce chiffre d'affaires est calculé sur toutes ses opérations imposables, en Suisse et à l'étranger. Pour une PME française, le seuil est donc presque toujours dépassé : la vraie question est de savoir si ses opérations en Suisse sont imposables en Suisse.
 
@@ -76,7 +76,7 @@ Le périmètre a été recentré sur **quatre cantons prioritaires**. Les règle
 
 Ce guide est publié par **Leadr**, société suisse basée à Bâle et dirigée par **Luc Rohmer**, CEO. Leadr accompagne les PME, PMI et ETI françaises qui veulent vendre ou s'implanter en Suisse : vérification des règles applicables à l'offre, préparation commerciale, mise en relation avec les bons décideurs et, quand l'activité le justifie, implantation. Pour les questions fiscales et douanières, Leadr travaille avec des fiduciaires, des transitaires et des avocats suisses, et coordonne leur intervention pour le client.
 
-Ce guide présente les règles générales en vigueur en octobre 2026. Il ne remplace pas l'avis d'un fiduciaire ou d'un conseiller fiscal sur votre situation précise.
+Ce guide présente les règles générales en vigueur en décembre 2026. Il ne remplace pas l'avis d'un fiduciaire ou d'un conseiller fiscal sur votre situation précise.
 
 ## 7. Questions fréquentes
 
@@ -104,4 +104,4 @@ En règle générale, non. Ces prestations sont soumises à l'impôt sur les acq
 
 Les deux sont possibles. Un prix en francs suisses rassure l'acheteur et facilite la comparaison, mais reporte le risque de change sur vous. Ce choix se fait avant la première offre, avec une règle claire.
 
-*Sources : Administration fédérale des contributions (AFC), assujettissement des entreprises étrangères, taux de TVA et communiqué du 5 octobre 2026, Secrétariat d'État à l'économie (SECO), suppression des droits de douane sur les produits industriels, Office fédéral de la douane et de la sécurité des frontières (OFDF), Direction générale des douanes et droits indirects, exonération de TVA à l'exportation. Étude de cas : dossier d'accompagnement Leadr, anonymisé (2026).*
+*Sources : Administration fédérale des contributions (AFC), assujettissement des entreprises étrangères, taux de TVA et communiqué du 5 octobre 2026, Département fédéral de l'intérieur, résultat de la votation du 29 novembre 2026, Secrétariat d'État à l'économie (SECO), suppression des droits de douane sur les produits industriels, Office fédéral de la douane et de la sécurité des frontières (OFDF), Direction générale des douanes et droits indirects, exonération de TVA à l'exportation. Étude de cas : dossier d'accompagnement Leadr, anonymisé (2026).*

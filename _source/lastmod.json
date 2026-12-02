@@ -4,11 +4,11 @@
   "date": "2026-11-27"
  },
  "https://www.leadr.ch/de/": {
-  "hash": "c1a71fe4ec0fd71b",
+  "hash": "302be2a9b35fa16a",
   "date": "2026-12-02"
  },
  "https://www.leadr.ch/en/": {
-  "hash": "3efd5f39c8d7df93",
+  "hash": "e305b56d0277e846",
   "date": "2026-12-02"
  },
  "https://www.leadr.ch/vers-la-suisse.html": {
@@ -16,11 +16,11 @@
   "date": "2026-11-27"
  },
  "https://www.leadr.ch/de/in-der-schweiz-verkaufen.html": {
-  "hash": "2cd92f3c418d98e9",
+  "hash": "f0f63f5f2ec8ba54",
   "date": "2026-12-02"
  },
  "https://www.leadr.ch/en/vers-la-suisse.html": {
-  "hash": "7e34b67bb3551bd9",
+  "hash": "13e0ac31fdc14bd4",
   "date": "2026-12-02"
  },
  "https://www.leadr.ch/vers-la-france.html": {
@@ -40,12 +40,12 @@
   "date": "2026-11-27"
  },
  "https://www.leadr.ch/de/zwischen-sprachregionen.html": {
-  "hash": "0e8929b288219abb",
-  "date": "2026-11-27"
+  "hash": "b5e325d0c864558a",
+  "date": "2026-12-02"
  },
  "https://www.leadr.ch/en/entre-regions-suisses.html": {
-  "hash": "4e81f57d2148ca42",
-  "date": "2026-11-27"
+  "hash": "9b52a87d51866ca4",
+  "date": "2026-12-02"
  },
  "https://www.leadr.ch/methode.html": {
   "hash": "5faea66891e11d63",
@@ -88,12 +88,12 @@
   "date": "2026-10-29"
  },
  "https://www.leadr.ch/de/firmengruendung.html": {
-  "hash": "bed76f5fd3da3502",
-  "date": "2026-10-29"
+  "hash": "5be7b78de963cd9d",
+  "date": "2026-12-02"
  },
  "https://www.leadr.ch/en/implantation.html": {
-  "hash": "6a75e610076de0f1",
-  "date": "2026-10-29"
+  "hash": "6c26e94f7a3e3823",
+  "date": "2026-12-02"
  },
  "https://www.leadr.ch/relocalisation.html": {
   "hash": "8ee94b323f321615",
@@ -136,12 +136,12 @@
   "date": "2026-10-29"
  },
  "https://www.leadr.ch/de/wissenswertes.html": {
-  "hash": "1d893bc7f1dd4eac",
-  "date": "2026-10-29"
+  "hash": "cce5e007eed3bf6f",
+  "date": "2026-12-02"
  },
  "https://www.leadr.ch/en/reperes.html": {
-  "hash": "e3b1d7fb4f3ca9ac",
-  "date": "2026-10-29"
+  "hash": "af7059beca30a0d8",
+  "date": "2026-12-02"
  },
  "https://www.leadr.ch/contact.html": {
   "hash": "570767c49bd14bbb",
@@ -196,11 +196,11 @@
   "date": "2026-10-29"
  },
  "https://www.leadr.ch/de/vertriebspartner-schweiz.html": {
-  "hash": "5369cb4c644310c0",
+  "hash": "2538ef9e8962a05a",
   "date": "2026-12-02"
  },
  "https://www.leadr.ch/en/distributeur-suisse.html": {
-  "hash": "cf9383bef7977ca2",
+  "hash": "2cd5408de87a3cd5",
   "date": "2026-12-02"
  },
  "https://www.leadr.ch/distributeur-france.html": {
@@ -216,16 +216,16 @@
   "date": "2026-10-21"
  },
  "https://www.leadr.ch/vendre-en-suisse-tva-douane.html": {
-  "hash": "80443eb1af8cc4bf",
-  "date": "2026-10-29"
+  "hash": "fec984e8bd1fe7ba",
+  "date": "2026-12-02"
  },
  "https://www.leadr.ch/entreprise-suisse-s-implanter-en-france.html": {
   "hash": "2efb81518650c392",
   "date": "2026-10-29"
  },
  "https://www.leadr.ch/de/markteintritt-frankreich.html": {
-  "hash": "44de3c4087299e54",
-  "date": "2026-10-29"
+  "hash": "b231a33be1cb9a07",
+  "date": "2026-12-02"
  },
  "https://www.leadr.ch/marketing-externalise.html": {
   "hash": "ce3b9f0261ba85bb",
@@ -276,11 +276,19 @@
   "date": "2026-11-27"
  },
  "https://www.leadr.ch/de/markteintritt-schweiz.html": {
-  "hash": "eec309f2168e7a86",
+  "hash": "71b4e6ae1f98a742",
   "date": "2026-12-02"
  },
  "https://www.leadr.ch/en/swiss-market-entry.html": {
-  "hash": "ddfc246ed90d5b28",
+  "hash": "f15d4e91b6f72874",
+  "date": "2026-12-02"
+ },
+ "https://www.leadr.ch/en/selling-in-switzerland.html": {
+  "hash": "475ec72366e44be5",
+  "date": "2026-12-02"
+ },
+ "https://www.leadr.ch/de/vertrieb-schweiz.html": {
+  "hash": "66b333440017b7c8",
   "date": "2026-12-02"
  }
 }

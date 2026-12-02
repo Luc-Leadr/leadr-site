@@ -586,6 +586,16 @@
       "permanent": true
     },
     {
+      "source": "/en/selling-in-switzerland",
+      "destination": "/en/selling-in-switzerland.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/vertrieb-schweiz",
+      "destination": "/de/vertrieb-schweiz.html",
+      "permanent": true
+    },
+    {
       "source": "/de/index.html",
       "destination": "/de/",
       "permanent": true

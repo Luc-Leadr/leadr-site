@@ -9,6 +9,8 @@ GUIDES = {
     'og-guide-marketing.png': ('Guide 2026', 'Marketing externalisé pour le marché suisse', 'France → Suisse · leadr.ch'),
     'og-guide-france.png': ('Guide 2026', 'S\'implanter en France : guide pour les entreprises suisses', 'Suisse → France · leadr.ch'),
     'og-guide-markteintritt.png': ('Leitfaden 2026', 'Markteintritt Frankreich für Schweizer KMU', 'Schweiz → Frankreich · leadr.ch'),
+    'og-guide-selling-switzerland.png': ('Guide 2026', 'Selling in Switzerland from abroad', 'International companies · leadr.ch'),
+    'og-guide-vertrieb-schweiz.png': ('Leitfaden 2026', 'Vertrieb in der Schweiz für deutsche Hersteller', 'Deutschland → Schweiz · leadr.ch'),
 }
 def page(k, h, sub):
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>
