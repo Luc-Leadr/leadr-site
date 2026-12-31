@@ -97,6 +97,6 @@ Selten. Ausser in internationalen Konzernen erwarten französische Einkäufer Un
 
 ### Wie lange dauert ein erfolgreicher Markteintritt in Frankreich?
 
-Rechnen Sie mit 18 bis 24 Monaten für eine dauerhafte Präsenz. Die Grösse des Marktes erlaubt danach ein rasches Wachstum, wenn die Grundlagen stimmen.
+Rechnen Sie mit 12 bis 18 Monaten für eine dauerhafte Präsenz. Die Grösse des Marktes erlaubt danach ein rasches Wachstum, wenn die Grundlagen stimmen.
 
 *Quellen: Bulletin officiel des finances publiques (BOFiP), Fiskalvertretung für Unternehmen ausserhalb der EU (Artikel 289 A Code général des impôts und Verordnung vom 15. Mai 2013 mit Änderungen), französische Zollverwaltung (DGDDI), Abrechnung der Einfuhrmehrwertsteuer, französisches Arbeitsministerium, Entsendemeldung SIPSI, DREETS Grand Est, Fragen und Antworten zur Entsendung, Code de commerce, Artikel L441-10, INSEE.*

@@ -105,6 +105,6 @@ Par celle où vos clients sont concentrés, pas forcément par Paris. Selon votr
 
 ### Combien de temps faut-il pour réussir en France ?
 
-Comptez en général 18 à 24 mois pour une présence durable. La taille du marché permet de grandir vite ensuite, à condition de ne pas brûler les étapes.
+Comptez en général 12 à 18 mois pour une présence durable. La taille du marché permet de grandir vite ensuite, à condition de ne pas brûler les étapes.
 
 *Sources : Bulletin officiel des finances publiques (BOFiP), représentation fiscale des assujettis établis hors de l'Union européenne (article 289 A du code général des impôts et arrêté du 15 mai 2013 modifié), Direction générale des douanes et droits indirects, autoliquidation de la TVA à l'importation, Ministère du Travail, déclaration de détachement SIPSI, DREETS Grand Est, questions et réponses sur le détachement, Code de commerce, article L441-10, INSEE.*

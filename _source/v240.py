@@ -27,8 +27,8 @@ N(FORM_LABEL['fr'], FORM_LABEL['de'], FORM_LABEL['en'])
 _sub('index.html',
      'Leadr est votre antenne sur le marché visé. Nous vous renseignons, nous vous aidons à adapter votre offre aux règles locales et nous vous présentons aux bonnes personnes.',
      N("Leadr devient votre équipe de développement commercial sur le marché visé. Nous validons votre potentiel, identifions les décideurs et développons vos opportunités sur le terrain, sans que vous ayez à recruter localement.",
-       'Leadr wird Ihr Vertriebsteam im Zielmarkt. Wir prüfen Ihr Marktpotenzial, ermitteln die richtigen Entscheidungsträger und bauen Ihr Geschäft vor Ort auf, ohne dass Sie dort eigenes Personal einstellen müssen.',
-       'Leadr becomes your business development team in the target market. We assess your potential, identify the decision-makers and build your business on the ground, without you having to hire locally.'))
+       'Leadr wird Ihr Vertriebsteam im Zielmarkt. Wir prüfen Ihr Marktpotenzial, ermitteln die richtigen Entscheidungsträger und entwickeln Ihre Geschäftsmöglichkeiten vor Ort, ohne dass Sie dort eigenes Personal einstellen müssen.',
+       'Leadr becomes your business development team in the target market. We assess your potential, identify the decision-makers and develop your business opportunities on the ground, without you having to hire locally.'))
 _sub('index.html', '<a class="btn btn-line btn-lg" href="#exemples">Voir des exemples</a></div>',
      '<a class="btn btn-line btn-lg" href="contact.html#formulaire">' + FORM_LABEL['fr'] + '</a></div>')
 _sub('index.html', '<p class="micro">Appel de prise de contact sans engagement, réservé en deux clics.</p>',
@@ -169,47 +169,21 @@ _sub('index.html', 'Un périmètre ramené de 26 à 4 cantons, et une offre conf
      N("Un périmètre ramené de 26 à 4 cantons prioritaires, et les adaptations de l'offre listées à l'avance.",
        'Zielgebiet von 26 auf 4 Schwerpunktkantone eingegrenzt, nötige Anpassungen des Angebots im Voraus aufgelistet.',
        'Scope narrowed from 26 to 4 priority cantons, with the changes needed to the offer listed in advance.'))
-# chantiers : la démarche, sans annoncer de résultat obtenu
-_c3 = [
-    ('cas-clients.html',
-     "<dt>Ce que nous avons fait</dt><dd>Clarification des règles applicables aux prestataires étrangers, comparaison des options possibles (optimiser le fonctionnement actuel, s'associer à un partenaire local ou créer une structure), puis recommandation argumentée.</dd>",
-     N('Notre démarche', 'Unser Vorgehen', 'Our approach'),
-     N("Clarifier les règles applicables aux prestataires étrangers, comparer les options possibles (optimiser le fonctionnement actuel, s'associer à un partenaire local ou créer une structure), puis remettre une recommandation argumentée.",
-       'Die Regeln für ausländische Dienstleister klären, die möglichen Wege vergleichen (bestehende Abläufe optimieren, mit einem lokalen Partner zusammenarbeiten oder eine Struktur gründen) und dann eine begründete Empfehlung abgeben.',
-       'Clarify the rules for foreign service providers, compare the possible options (optimise current operations, partner with a local company or set up an entity), then provide a reasoned recommendation.')),
-    ('cas-clients.html',
-     "<dt>Le résultat</dt><dd>Une décision prise sur des faits, au bon moment, sans créer de structure avant que l'activité ne la justifie.</dd>",
-     N("L'objectif", 'Das Ziel', 'The aim'),
-     N("Décider sur des faits, au bon moment, sans créer de structure avant que l'activité ne la justifie.",
-       'Auf Basis von Fakten und zum richtigen Zeitpunkt entscheiden, ohne vorschnell eine eigene Struktur zu gründen.',
-       'Decide on the facts, at the right time, without setting up an entity before the business warrants it.')),
-    ('index.html',
-     "<dt>Ce que nous avons fait</dt><dd>Règles clarifiées, options comparées : optimiser, s'associer, créer une structure.</dd>",
-     'Notre démarche',
-     N("Clarifier les règles, puis comparer les options : optimiser, s'associer, créer une structure.",
-       'Regeln klären, dann die Optionen vergleichen: optimieren, kooperieren oder eine eigene Struktur gründen.',
-       'Clarify the rules, then compare the options: optimise the current set-up, partner locally or set up an entity.')),
-]
-for _s, _o, _t, _d in _c3: _sub(_s, _o, f'<dt>{_t}</dt><dd>{_d}</dd>')
-_sub('index.html', '<span>Résultat</span>Une décision prise sur des faits, au bon moment.',
-     "<span>L'objectif</span>" + N('Décider sur des faits, au bon moment.', 'Auf Basis von Fakten entscheiden, zum richtigen Zeitpunkt.', 'Decide on the facts, at the right time.'))
-_sub('index.html', '<p class="kicker">Exemples de missions</p>',
-     '<p class="kicker">' + N('Exemples concrets', 'Konkrete Beispiele', 'Real examples') + '</p>')
-# question « Les cas présentés sont-ils réels ? » : page et données structurées
-_q_old = "Oui. Chaque cas est tiré d'une mission réelle. Le nom de l'entreprise n'est jamais publié, et les détails qui permettraient de la reconnaître sont retirés."
-_q_new = N("Oui. Chaque cas part d'une demande réelle. Le nom de l'entreprise n'est jamais publié, et les détails qui permettraient de la reconnaître sont retirés.",
-           'Ja. Jedes Beispiel geht auf eine echte Anfrage zurück. Der Name des Unternehmens wird nie veröffentlicht, und Angaben, die es erkennbar machen würden, werden weggelassen.',
-           'Yes. Each case starts from a real request. The company name is never published, and any detail that could identify it is removed.')
-_b = PAGES['cas-clients.html']['body']; _n = 0
-for _k, _x in enumerate(_b):
-    if _q_old in _x: _b[_k] = _x.replace(_q_old, _q_new); _n += 1
-assert _n == 2, _n
-
 # mêmes cas sur « Vers la Suisse » et « Vers la France » : mêmes formulations
 _sub('vers-la-suisse.html', "Une offre adaptée en amont, conforme dès le premier rendez-vous, et un plan d'approche canton par canton.",
      N("Les adaptations de l'offre listées à l'avance, quatre cantons prioritaires et un plan d'approche canton par canton.",
        'Die nötigen Anpassungen des Angebots im Voraus aufgelistet, vier Schwerpunktkantone und ein Vorgehensplan Kanton für Kanton.',
        'The changes needed to the offer listed in advance, four priority cantons and a canton-by-canton approach plan.'))
-for _s, _o, _t, _d in _c3[:2]: _sub('vers-la-suisse.html', _o, f'<dt>{_t}</dt><dd>{_d}</dd>')
 _sub('vers-la-france.html', "Cinq contacts justes plutôt que des centaines d'appels, et des premières rencontres avec de vrais décideurs.",
      "Cinq interlocuteurs prioritaires retenus, plutôt que des centaines d'appels. La prise de contact se fait ensuite avec le client, quand il est prêt.")
+
+# ---------------------------------------------------------------- 6. délai d'une présence durable : 12 à 18 mois (au lieu de 18 à 24)
+def _delai(x):
+    return (re.sub(r'18([ \u00a0])à([ \u00a0])24([ \u00a0])mois', r'12\1à\g<2>18\3mois', x)
+            .replace('18 bis 24 Monate', '12 bis 18 Monate').replace('18 to 24 months', '12 to 18 months'))
+for _l in ('de', 'en'):
+    for _k, _v in list(TR[_l].items()):
+        if isinstance(_v, str) and (_delai(_k) != _k or _delai(_v) != _v): TR[_l][_delai(_k)] = _delai(_v)
+for _p in PAGES.values():
+    _p['body'] = [_delai(_x) for _x in _p['body']]
+    _p['title'], _p['desc'] = _delai(_p['title']), _delai(_p['desc'])
