@@ -1240,6 +1240,8 @@ exec(open('v237.py', encoding='utf-8').read())  # v2.37 : relecture native allem
 exec(open('v238.py', encoding='utf-8').read())  # v2.38 : relecture native anglaise
 exec(open('v239.py', encoding='utf-8').read())  # v2.39 : quatrième direction (EN, DE)
 exec(open('v240.py', encoding='utf-8').read())  # v2.40 : positionnement, choix de contact, formulaire simplifié, cas clients
+exec(open('v241.py', encoding='utf-8').read())  # v2.41 : formulaire structuré pour le traitement des demandes entrantes
+exec(open('v242.py', encoding='utf-8').read())  # v2.42 : confidentialité, projet soumis à validation juridique
 
 if __name__ == '__main__':
     build()

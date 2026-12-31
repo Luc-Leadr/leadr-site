@@ -723,3 +723,23 @@ h3{font-weight:600; letter-spacing:-0.005em}
   .cmp-us .cmp-l{color:#FF7A85}
 }
 @media (max-width:700px){ .choice{grid-template-columns:1fr; margin-top:32px} .choice-c{padding:24px 20px} .choice-c .btn{width:100%} }
+
+/* v2.41 : confirmations et erreurs du formulaire */
+.form-msg:empty{display:none}
+.form-msg:focus{outline:none}
+.form-msg{font-weight:400}
+.form-msg p{margin:0 0 .6em}
+.form-msg p:last-child{margin-bottom:0}
+.form-msg.err{padding:18px 20px; background:#FDECEE; border-left:4px solid var(--red-dark); color:var(--ink)}
+.form-msg.err > p:first-child{font-weight:700; color:var(--red-dark)}
+.form-msg.ok{padding:28px 28px 30px; background:var(--paper); border-top:4px solid var(--red)}
+.form-ok-t{display:block; font-size:1.35rem; line-height:1.2; margin-bottom:12px}
+.form-msg .actions{margin-top:22px}
+.form-msg .btn-line{background:none; font-family:inherit; cursor:pointer}
+.form.is-sent > :not(.form-msg){display:none !important}
+.form-msg.ok{scroll-margin-top:120px}
+.form [aria-invalid=true]:not([type=radio]):not([type=checkbox]){border-color:var(--red-dark)}
+.form [aria-invalid=true] + span{border-color:var(--red-dark)}
+.form-sim{margin:18px 0 0; padding:16px 18px; background:var(--white); border:1px solid var(--rule); font-size:.92rem; overflow-wrap:anywhere}
+.form-sim dt{font-weight:700}
+.form-sim dd{margin:0 0 8px; color:var(--muted)}
