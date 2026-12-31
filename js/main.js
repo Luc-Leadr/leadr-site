@@ -71,13 +71,15 @@ function contactForm(f, L) {
     var d = new FormData(f), v = function (n) { return String(d.get(n) || '').trim(); }, p = [];
     var add = function (k, x) { if (x) p.push([k, x]); };
     var prod = live ? 'production' : 'test';
-    add('_subject', (live ? '[LEADR WEB]' : '[LEADR WEB TEST]') + ' Nouvelle demande entrante ' + ref);
+    add('_subject', (live ? '[LEADR WEB]' : '[LEADR WEB TEST]') + ' ' + v('_subject').replace(/^\[LEADR WEB\]\s*/, '') + ' ' + ref);
     ['_template', '_captcha'].forEach(function (k) { add(k, v(k)); });
     p.push(['_honey', String(d.get('_honey') || '')]);
     add('reference', ref); add('date_soumission', new Date().toISOString().replace(/\.\d+Z$/, 'Z')); add('langue', v('langue'));
-    add('page_formulaire', location.pathname); add('page_origine', origin());
+    add('type_demande', v('type_demande')); add('page_formulaire', location.pathname); add('page_origine', origin());
     ['nom', 'entreprise', 'email', 'fonction', 'telephone', 'pays', 'taille', 'marche_vise', 'nature_projet', 'message', 'consentement'].forEach(function (k) { add(k, v(k)); });
-    add('empreinte', print(v('email') + '|' + v('entreprise') + '|' + v('message'))); add('tentative', String(tries)); add('environnement', prod); add('format', v('format'));
+    var pd = [];                                                               // prédiagnostic : réponses jointes, absentes du formulaire de contact
+    f.querySelectorAll('[name^="pd_"]').forEach(function (i) { add(i.name, i.value); pd.push(i.value); });
+    add('empreinte', print(v('email') + '|' + v('entreprise') + '|' + v('message') + (pd.length ? '|' + pd.join('|') : ''))); add('tentative', String(tries)); add('environnement', prod); add('format', v('format'));
     return p;
   }
   function done(p) {

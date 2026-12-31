@@ -596,6 +596,31 @@
       "permanent": true
     },
     {
+      "source": "/prediagnostic",
+      "destination": "/prediagnostic.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/markt-check",
+      "destination": "/de/markt-check.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/prediagnostic.html",
+      "destination": "/de/markt-check.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/prediagnostic",
+      "destination": "/de/markt-check.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/export-readiness-check",
+      "destination": "/en/export-readiness-check.html",
+      "permanent": true
+    },
+    {
       "source": "/de/index.html",
       "destination": "/de/",
       "permanent": true
