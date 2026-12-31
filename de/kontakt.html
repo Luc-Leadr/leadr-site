@@ -23,8 +23,8 @@
 <link rel="icon" href="../favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../fonts/arimo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/style.css?v=2.39">
-<script src="../js/main.js?v=2.39" defer></script>
+<link rel="stylesheet" href="../css/style.css?v=2.40">
+<script src="../js/main.js?v=2.40" defer></script>
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://www.leadr.ch/de/"}, {"@type": "ListItem", "position": 2, "name": "Kontakt", "item": "https://www.leadr.ch/de/kontakt.html"}]}</script>
@@ -43,8 +43,9 @@
   </div>
 </header>
 <main id="contenu">
-<section class="hero hero-sm"><div class="wrap hero-grid">
-  <div class="hero-txt"><p class="kicker">Kontakt</p><h1>Vereinbaren wir einen Termin.</h1><p class="lead">Am einfachsten: Buchen Sie direkt ein Erstgespräch im Kalender von Luc Rohmer, CEO von Leadr. Sie schreiben lieber? Das Formular finden Sie gleich darunter.</p><div class="actions"><a class="btn btn-red" href="https://cal.com/lrohmer/meeting" target="_blank" rel="noopener">Termin wählen</a><a class="btn btn-line" href="#formulaire">Nachricht schreiben</a></div></div>
+<section class="hero hero-sm"><div class="wrap">
+  <div class="hero-txt"><p class="kicker">Kontakt</p><h1>Vereinbaren wir einen Termin.</h1><p class="lead">Zwei Wege für den Einstieg: Sprechen wir miteinander, oder beschreiben Sie Ihr Projekt schriftlich.</p></div>
+  <div class="choice"><div class="choice-c choice-main"><h2>Termin online buchen</h2><p>Wählen Sie einen Termin im Kalender von Luc Rohmer, CEO von Leadr, für ein erstes unverbindliches Gespräch.</p><a class="btn btn-red btn-lg" href="https://cal.com/lrohmer/meeting" target="_blank" rel="noopener">Termin wählen</a></div><div class="choice-c"><h2>Ihr Projekt schriftlich beschreiben</h2><p>Beschreiben Sie Ihr Projekt in ein paar Zeilen. Wir lesen Ihre Nachricht und melden uns dann bei Ihnen.</p><a class="btn btn-line btn-lg" href="#formulaire">Formular ausfüllen</a></div></div>
 </div></section>
 <section class="sec sec-white" id="formulaire"><div class="wrap split">
   <div class="split-head"><p class="kicker">Ihre Anfrage</p><h2>Ein paar Zeilen genügen.</h2>
@@ -55,12 +56,10 @@
   <form class="form" action="https://formsubmit.co/ajax/lrohmer@leadr.ch" method="POST" novalidate>
     <input type="hidden" name="_subject" value="Nouvelle demande depuis leadr.ch (version allemande)"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
     <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="form-req">Fünf Angaben genügen. Weitere Details sind freiwillig.</p>
     <div class="f2"><label>Vorname und Name<input name="nom" autocomplete="name" required></label>
-    <label>Funktion<input name="fonction" autocomplete="organization-title" required></label></div>
-    <div class="f2"><label>Unternehmen<input name="entreprise" autocomplete="organization" required></label>
-    <label>Geschäftliche E-Mail-Adresse<input type="email" name="email" autocomplete="email" required></label></div>
-    <div class="f2"><label><span>Telefon <span class="opt">(optional)</span></span><input type="tel" name="telephone" autocomplete="tel"></label>
-    <label>Land Ihres Unternehmens<input name="pays" autocomplete="country-name" required></label></div>
+    <label>Unternehmen<input name="entreprise" autocomplete="organization" required></label></div>
+    <label>Geschäftliche E-Mail-Adresse<input type="email" name="email" autocomplete="email" required></label>
     <fieldset><legend>Ihr Vorhaben</legend><div class="chips">
       <label class="chip"><input type="radio" name="projet" value="France vers Suisse" required><span>Von Frankreich in die Schweiz</span></label>
       <label class="chip"><input type="radio" name="projet" value="Autre pays vers Suisse"><span>Aus einem anderen Land in die Schweiz</span></label>
@@ -69,8 +68,12 @@
       <label class="chip"><input type="radio" name="projet" value="Recherche de distributeur"><span>Vertriebspartner finden</span></label>
       <label class="chip"><input type="radio" name="projet" value="Implantation ou relocalisation"><span>Firmengründung oder Verlagerung</span></label>
       <label class="chip"><input type="radio" name="projet" value="Autre"><span>Anderes</span></label></div></fieldset>
-    <label>Unternehmensgrösse<select name="taille" required><option value="">Bitte wählen</option><option>Weniger als 50 Mitarbeitende</option><option>50 bis 250 Mitarbeitende</option><option>250 bis 5000 Mitarbeitende</option><option>Mehr als 5000 Mitarbeitende</option></select></label>
     <label><span>Ihre Nachricht <span class="opt">(Ihre Produkte oder Dienstleistungen, Zielmarkt, Ihre Erwartungen)</span></span><textarea name="message" rows="5" required></textarea></label>
+    <details class="form-more"><summary>Weitere Angaben machen (freiwillig)</summary><div class="form-more-in">
+    <div class="f2"><label>Funktion<input name="fonction" autocomplete="organization-title"></label>
+    <label>Telefon<input type="tel" name="telephone" autocomplete="tel"></label></div>
+    <div class="f2"><label>Land Ihres Unternehmens<input name="pays" autocomplete="country-name"></label>
+    <label>Unternehmensgrösse<select name="taille"><option value="">Bitte wählen</option><option>Weniger als 50 Mitarbeitende</option><option>50 bis 250 Mitarbeitende</option><option>250 bis 5000 Mitarbeitende</option><option>Mehr als 5000 Mitarbeitende</option></select></label></div></div></details>
     <label class="consent"><input type="checkbox" name="consentement" required><span>Ich bin einverstanden, dass Leadr diese Angaben zur Beantwortung meiner Anfrage verwendet. <a href="impressum.html">Mehr erfahren</a></span></label>
     <button class="btn btn-red btn-lg" type="submit">Anfrage senden</button>
     <p class="form-msg" role="status" aria-live="polite"></p>

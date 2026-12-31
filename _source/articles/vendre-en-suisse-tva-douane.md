@@ -70,7 +70,7 @@ Une PME française qui fabrique des équipements industriels voulait vendre ses 
 
 L'analyse a mis en évidence deux points que l'entreprise n'avait pas anticipés. Ses équipements sont livrés et montés sur place par ses propres techniciens : l'opération relève donc d'un contrat d'entreprise exécuté en Suisse, qui impose l'inscription à la TVA suisse et un représentant fiscal. Les prescriptions techniques applicables à ce type d'installation varient par ailleurs d'un canton à l'autre.
 
-Le périmètre a été recentré sur **quatre cantons prioritaires**. Les règles techniques, la TVA, la douane et l'annonce des interventions des techniciens ont été clarifiées pour chacun. L'entreprise aborde ses premiers rendez-vous avec une offre conforme, chiffrée en francs suisses, et des réponses prêtes aux questions des acheteurs.
+Le périmètre a été recentré sur **quatre cantons prioritaires**. Les règles techniques, la TVA, la douane et l'annonce des interventions des techniciens ont été clarifiées pour chacun. L'entreprise aborde ses premiers rendez-vous avec une offre adaptée, chiffrée en francs suisses, et des réponses prêtes aux questions des acheteurs.
 
 ## 6. Qui publie ce guide
 

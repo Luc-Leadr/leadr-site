@@ -1239,6 +1239,7 @@ exec(open('v236.py', encoding='utf-8').read())  # v2.36 : guides pour les entrep
 exec(open('v237.py', encoding='utf-8').read())  # v2.37 : relecture native allemande
 exec(open('v238.py', encoding='utf-8').read())  # v2.38 : relecture native anglaise
 exec(open('v239.py', encoding='utf-8').read())  # v2.39 : quatrième direction (EN, DE)
+exec(open('v240.py', encoding='utf-8').read())  # v2.40 : positionnement, choix de contact, formulaire simplifié, cas clients
 
 if __name__ == '__main__':
     build()

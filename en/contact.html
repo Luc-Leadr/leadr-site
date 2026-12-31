@@ -23,8 +23,8 @@
 <link rel="icon" href="../favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../fonts/arimo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/style.css?v=2.39">
-<script src="../js/main.js?v=2.39" defer></script>
+<link rel="stylesheet" href="../css/style.css?v=2.40">
+<script src="../js/main.js?v=2.40" defer></script>
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.leadr.ch/en/"}, {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.leadr.ch/en/contact.html"}]}</script>
@@ -43,8 +43,9 @@
   </div>
 </header>
 <main id="contenu">
-<section class="hero hero-sm"><div class="wrap hero-grid">
-  <div class="hero-txt"><p class="kicker">Contact</p><h1>Let's meet.</h1><p class="lead">The simplest way: book an introductory call directly in the calendar of Luc Rohmer, CEO of Leadr. Prefer to write? The form is just below.</p><div class="actions"><a class="btn btn-red" href="https://cal.com/lrohmer/meeting" target="_blank" rel="noopener">Choose a slot</a><a class="btn btn-line" href="#formulaire">Write a message</a></div></div>
+<section class="hero hero-sm"><div class="wrap">
+  <div class="hero-txt"><p class="kicker">Contact</p><h1>Let's meet.</h1><p class="lead">Two ways to start: talk to us, or tell us about your project in writing.</p></div>
+  <div class="choice"><div class="choice-c choice-main"><h2>Book a call online</h2><p>Choose a time in the calendar of Luc Rohmer, CEO of Leadr, for a first no-obligation call.</p><a class="btn btn-red btn-lg" href="https://cal.com/lrohmer/meeting" target="_blank" rel="noopener">Choose a slot</a></div><div class="choice-c"><h2>Describe your project in writing</h2><p>Describe your project in a few lines. We read your message, then get back to you to discuss it.</p><a class="btn btn-line btn-lg" href="#formulaire">Fill in the form</a></div></div>
 </div></section>
 <section class="sec sec-white" id="formulaire"><div class="wrap split">
   <div class="split-head"><p class="kicker">Your request</p><h2>A few lines are enough.</h2>
@@ -55,12 +56,10 @@
   <form class="form" action="https://formsubmit.co/ajax/lrohmer@leadr.ch" method="POST" novalidate>
     <input type="hidden" name="_subject" value="Nouvelle demande depuis leadr.ch (version anglaise)"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
     <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="form-req">Five details are enough. Anything further is optional.</p>
     <div class="f2"><label>Full name<input name="nom" autocomplete="name" required></label>
-    <label>Job title<input name="fonction" autocomplete="organization-title" required></label></div>
-    <div class="f2"><label>Company<input name="entreprise" autocomplete="organization" required></label>
-    <label>Business email<input type="email" name="email" autocomplete="email" required></label></div>
-    <div class="f2"><label><span>Phone <span class="opt">(optional)</span></span><input type="tel" name="telephone" autocomplete="tel"></label>
-    <label>Country where your company is based<input name="pays" autocomplete="country-name" required></label></div>
+    <label>Company<input name="entreprise" autocomplete="organization" required></label></div>
+    <label>Business email<input type="email" name="email" autocomplete="email" required></label>
     <fieldset><legend>Your project</legend><div class="chips">
       <label class="chip"><input type="radio" name="projet" value="France vers Suisse" required><span>From France to Switzerland</span></label>
       <label class="chip"><input type="radio" name="projet" value="Autre pays vers Suisse"><span>From another country to Switzerland</span></label>
@@ -69,8 +68,12 @@
       <label class="chip"><input type="radio" name="projet" value="Recherche de distributeur"><span>Finding a distributor</span></label>
       <label class="chip"><input type="radio" name="projet" value="Implantation ou relocalisation"><span>Company set-up or relocation</span></label>
       <label class="chip"><input type="radio" name="projet" value="Autre"><span>Other</span></label></div></fieldset>
-    <label>Company size<select name="taille" required><option value="">Select</option><option>Fewer than 50 employees</option><option>50 to 250 employees</option><option>250 to 5,000 employees</option><option>More than 5,000 employees</option></select></label>
     <label><span>Your message <span class="opt">(your products or services, target market, what you expect from us)</span></span><textarea name="message" rows="5" required></textarea></label>
+    <details class="form-more"><summary>Add more details (optional)</summary><div class="form-more-in">
+    <div class="f2"><label>Job title<input name="fonction" autocomplete="organization-title"></label>
+    <label>Phone<input type="tel" name="telephone" autocomplete="tel"></label></div>
+    <div class="f2"><label>Country where your company is based<input name="pays" autocomplete="country-name"></label>
+    <label>Company size<select name="taille"><option value="">Select</option><option>Fewer than 50 employees</option><option>50 to 250 employees</option><option>250 to 5,000 employees</option><option>More than 5,000 employees</option></select></label></div></div></details>
     <label class="consent"><input type="checkbox" name="consentement" required><span>I agree that Leadr may use this information to respond to my request. <a href="mentions-legales.html">Learn more</a></span></label>
     <button class="btn btn-red btn-lg" type="submit">Send request</button>
     <p class="form-msg" role="status" aria-live="polite"></p>
