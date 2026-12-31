@@ -1,14 +1,14 @@
 {
  "https://www.leadr.ch/": {
-  "hash": "93d74475e8e72b36",
+  "hash": "9982ffae68b72f17",
   "date": "2026-12-31"
  },
  "https://www.leadr.ch/de/": {
-  "hash": "c5db69a31b98ba85",
+  "hash": "5683334234c0b402",
   "date": "2026-12-31"
  },
  "https://www.leadr.ch/en/": {
-  "hash": "727a5f09469d98fd",
+  "hash": "d4a39c7c63d09dd0",
   "date": "2026-12-31"
  },
  "https://www.leadr.ch/vers-la-suisse.html": {
@@ -144,28 +144,28 @@
   "date": "2026-12-31"
  },
  "https://www.leadr.ch/contact.html": {
-  "hash": "a42812dc35a01ad4",
+  "hash": "48277d8330fca12d",
   "date": "2026-12-31"
  },
  "https://www.leadr.ch/de/kontakt.html": {
-  "hash": "7542a97e952cd8d7",
+  "hash": "5298daca00a7cb27",
   "date": "2026-12-31"
  },
  "https://www.leadr.ch/en/contact.html": {
-  "hash": "f733b26af13b6fc8",
+  "hash": "a9c3ef7ab524428d",
   "date": "2026-12-31"
  },
  "https://www.leadr.ch/mentions-legales.html": {
-  "hash": "5f2e14fe1fb2c9b3",
-  "date": "2026-12-02"
+  "hash": "ee2458ab686444b6",
+  "date": "2026-12-31"
  },
  "https://www.leadr.ch/de/impressum.html": {
-  "hash": "fe95c5e7c7fe57ad",
-  "date": "2026-12-02"
+  "hash": "2efe8eea5502b291",
+  "date": "2026-12-31"
  },
  "https://www.leadr.ch/en/mentions-legales.html": {
-  "hash": "663a846230e8a2cd",
-  "date": "2026-12-02"
+  "hash": "965aa4c4c9846326",
+  "date": "2026-12-31"
  },
  "https://www.leadr.ch/implantation-suisse-pme-francaises.html": {
   "hash": "1d581fd8f0580135",
@@ -290,5 +290,17 @@
  "https://www.leadr.ch/de/vertrieb-schweiz.html": {
   "hash": "1a5e015021da4bda",
   "date": "2026-12-02"
+ },
+ "https://www.leadr.ch/prediagnostic.html": {
+  "hash": "c556f69cb038b61f",
+  "date": "2026-12-31"
+ },
+ "https://www.leadr.ch/de/markt-check.html": {
+  "hash": "853e82f9c787e4c5",
+  "date": "2026-12-31"
+ },
+ "https://www.leadr.ch/en/export-readiness-check.html": {
+  "hash": "8a22533a448e72f8",
+  "date": "2026-12-31"
  }
 }
