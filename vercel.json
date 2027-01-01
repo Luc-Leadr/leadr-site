@@ -1,0 +1,676 @@
+{
+  "redirects": [
+    {
+      "source": "/developpement-commercial.html",
+      "destination": "/methode.html",
+      "permanent": true
+    },
+    {
+      "source": "/validation-marche.html",
+      "destination": "/methode.html",
+      "permanent": true
+    },
+    {
+      "source": "/offre-pme-pmi.html",
+      "destination": "/implantation.html",
+      "permanent": true
+    },
+    {
+      "source": "/offre-eti-grands-comptes.html",
+      "destination": "/implantation.html",
+      "permanent": true
+    },
+    {
+      "source": "/partenaires.html",
+      "destination": "/leadr.html",
+      "permanent": true
+    },
+    {
+      "source": "/session-cadrage.html",
+      "destination": "/premier-rendez-vous.html",
+      "permanent": true
+    },
+    {
+      "source": "/ressources.html",
+      "destination": "/reperes.html",
+      "permanent": true
+    },
+    {
+      "source": "/delegation-commerciale",
+      "destination": "/prospection-externalisee-suisse.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/mentions-legales.html",
+      "permanent": true
+    },
+    {
+      "source": "/vers-la-suisse",
+      "destination": "/vers-la-suisse.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/in-der-schweiz-verkaufen",
+      "destination": "/de/in-der-schweiz-verkaufen.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/vers-la-suisse.html",
+      "destination": "/de/in-der-schweiz-verkaufen.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/vers-la-suisse",
+      "destination": "/de/in-der-schweiz-verkaufen.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/vers-la-suisse",
+      "destination": "/en/vers-la-suisse.html",
+      "permanent": true
+    },
+    {
+      "source": "/vers-la-france",
+      "destination": "/vers-la-france.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/expansion-frankreich",
+      "destination": "/de/expansion-frankreich.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/vers-la-france.html",
+      "destination": "/de/expansion-frankreich.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/vers-la-france",
+      "destination": "/de/expansion-frankreich.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/vers-la-france",
+      "destination": "/en/vers-la-france.html",
+      "permanent": true
+    },
+    {
+      "source": "/entre-regions-suisses",
+      "destination": "/entre-regions-suisses.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/zwischen-sprachregionen",
+      "destination": "/de/zwischen-sprachregionen.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/entre-regions-suisses.html",
+      "destination": "/de/zwischen-sprachregionen.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/entre-regions-suisses",
+      "destination": "/de/zwischen-sprachregionen.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/entre-regions-suisses",
+      "destination": "/en/entre-regions-suisses.html",
+      "permanent": true
+    },
+    {
+      "source": "/methode",
+      "destination": "/methode.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/methode",
+      "destination": "/de/methode.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/methode",
+      "destination": "/en/methode.html",
+      "permanent": true
+    },
+    {
+      "source": "/leadr",
+      "destination": "/leadr.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/ueber-uns",
+      "destination": "/de/ueber-uns.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/leadr.html",
+      "destination": "/de/ueber-uns.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/leadr",
+      "destination": "/de/ueber-uns.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/leadr",
+      "destination": "/en/leadr.html",
+      "permanent": true
+    },
+    {
+      "source": "/premier-rendez-vous",
+      "destination": "/premier-rendez-vous.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/erstgespraech",
+      "destination": "/de/erstgespraech.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/premier-rendez-vous.html",
+      "destination": "/de/erstgespraech.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/premier-rendez-vous",
+      "destination": "/de/erstgespraech.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/premier-rendez-vous",
+      "destination": "/en/premier-rendez-vous.html",
+      "permanent": true
+    },
+    {
+      "source": "/implantation",
+      "destination": "/implantation.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/firmengruendung",
+      "destination": "/de/firmengruendung.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/implantation.html",
+      "destination": "/de/firmengruendung.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/implantation",
+      "destination": "/de/firmengruendung.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/implantation",
+      "destination": "/en/implantation.html",
+      "permanent": true
+    },
+    {
+      "source": "/relocalisation",
+      "destination": "/relocalisation.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/standortverlagerung",
+      "destination": "/de/standortverlagerung.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/relocalisation.html",
+      "destination": "/de/standortverlagerung.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/relocalisation",
+      "destination": "/de/standortverlagerung.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/relocalisation",
+      "destination": "/en/relocalisation.html",
+      "permanent": true
+    },
+    {
+      "source": "/management-transition",
+      "destination": "/management-transition.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/interim-management",
+      "destination": "/de/interim-management.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/management-transition.html",
+      "destination": "/de/interim-management.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/management-transition",
+      "destination": "/de/interim-management.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/management-transition",
+      "destination": "/en/management-transition.html",
+      "permanent": true
+    },
+    {
+      "source": "/cas-clients",
+      "destination": "/cas-clients.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/fallbeispiele",
+      "destination": "/de/fallbeispiele.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/cas-clients.html",
+      "destination": "/de/fallbeispiele.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/cas-clients",
+      "destination": "/de/fallbeispiele.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/cas-clients",
+      "destination": "/en/cas-clients.html",
+      "permanent": true
+    },
+    {
+      "source": "/reperes",
+      "destination": "/reperes.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/wissenswertes",
+      "destination": "/de/wissenswertes.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/reperes.html",
+      "destination": "/de/wissenswertes.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/reperes",
+      "destination": "/de/wissenswertes.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/reperes",
+      "destination": "/en/reperes.html",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/kontakt",
+      "destination": "/de/kontakt.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/contact.html",
+      "destination": "/de/kontakt.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/contact",
+      "destination": "/de/kontakt.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/contact",
+      "destination": "/en/contact.html",
+      "permanent": true
+    },
+    {
+      "source": "/mentions-legales",
+      "destination": "/mentions-legales.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/impressum",
+      "destination": "/de/impressum.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/mentions-legales.html",
+      "destination": "/de/impressum.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/mentions-legales",
+      "destination": "/de/impressum.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/mentions-legales",
+      "destination": "/en/mentions-legales.html",
+      "permanent": true
+    },
+    {
+      "source": "/implantation-suisse-pme-francaises",
+      "destination": "/implantation-suisse-pme-francaises.html",
+      "permanent": true
+    },
+    {
+      "source": "/prospection-externalisee-suisse",
+      "destination": "/prospection-externalisee-suisse.html",
+      "permanent": true
+    },
+    {
+      "source": "/marketing-externalise-suisse",
+      "destination": "/marketing-externalise-suisse.html",
+      "permanent": true
+    },
+    {
+      "source": "/formats",
+      "destination": "/formats.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/mandatsformen",
+      "destination": "/de/mandatsformen.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/formats.html",
+      "destination": "/de/mandatsformen.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/formats",
+      "destination": "/de/mandatsformen.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/formats",
+      "destination": "/en/formats.html",
+      "permanent": true
+    },
+    {
+      "source": "/distributeur-suisse",
+      "destination": "/distributeur-suisse.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/vertriebspartner-schweiz",
+      "destination": "/de/vertriebspartner-schweiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/distributeur-suisse.html",
+      "destination": "/de/vertriebspartner-schweiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/distributeur-suisse",
+      "destination": "/de/vertriebspartner-schweiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/distributeur-suisse",
+      "destination": "/en/distributeur-suisse.html",
+      "permanent": true
+    },
+    {
+      "source": "/distributeur-france",
+      "destination": "/distributeur-france.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/vertriebspartner-frankreich",
+      "destination": "/de/vertriebspartner-frankreich.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/distributeur-france.html",
+      "destination": "/de/vertriebspartner-frankreich.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/distributeur-france",
+      "destination": "/de/vertriebspartner-frankreich.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/distributeur-france",
+      "destination": "/en/distributeur-france.html",
+      "permanent": true
+    },
+    {
+      "source": "/vendre-en-suisse-tva-douane",
+      "destination": "/vendre-en-suisse-tva-douane.html",
+      "permanent": true
+    },
+    {
+      "source": "/entreprise-suisse-s-implanter-en-france",
+      "destination": "/entreprise-suisse-s-implanter-en-france.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/markteintritt-frankreich",
+      "destination": "/de/markteintritt-frankreich.html",
+      "permanent": true
+    },
+    {
+      "source": "/marketing-externalise",
+      "destination": "/marketing-externalise.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/ausgelagertes-marketing",
+      "destination": "/de/ausgelagertes-marketing.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/marketing-externalise.html",
+      "destination": "/de/ausgelagertes-marketing.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/marketing-externalise",
+      "destination": "/de/ausgelagertes-marketing.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/marketing-externalise",
+      "destination": "/en/marketing-externalise.html",
+      "permanent": true
+    },
+    {
+      "source": "/adaptation-marche-suisse",
+      "destination": "/adaptation-marche-suisse.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/anpassung-schweizer-markt",
+      "destination": "/de/anpassung-schweizer-markt.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/adaptation-marche-suisse.html",
+      "destination": "/de/anpassung-schweizer-markt.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/adaptation-marche-suisse",
+      "destination": "/de/anpassung-schweizer-markt.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/adaptation-marche-suisse",
+      "destination": "/en/adaptation-marche-suisse.html",
+      "permanent": true
+    },
+    {
+      "source": "/page-de-vente-suisse",
+      "destination": "/page-de-vente-suisse.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/verkaufsseite-schweiz",
+      "destination": "/de/verkaufsseite-schweiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/page-de-vente-suisse.html",
+      "destination": "/de/verkaufsseite-schweiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/page-de-vente-suisse",
+      "destination": "/de/verkaufsseite-schweiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/page-de-vente-suisse",
+      "destination": "/en/page-de-vente-suisse.html",
+      "permanent": true
+    },
+    {
+      "source": "/podcast-filme",
+      "destination": "/podcast-filme.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/video-podcast",
+      "destination": "/de/video-podcast.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/podcast-filme.html",
+      "destination": "/de/video-podcast.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/podcast-filme",
+      "destination": "/de/video-podcast.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/podcast-filme",
+      "destination": "/en/podcast-filme.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/markteintritt-schweiz",
+      "destination": "/de/markteintritt-schweiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/international.html",
+      "destination": "/de/markteintritt-schweiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/international",
+      "destination": "/de/markteintritt-schweiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/swiss-market-entry",
+      "destination": "/en/swiss-market-entry.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/selling-in-switzerland",
+      "destination": "/en/selling-in-switzerland.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/vertrieb-schweiz",
+      "destination": "/de/vertrieb-schweiz.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/index.html",
+      "destination": "/de/",
+      "permanent": true
+    },
+    {
+      "source": "/en/index.html",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/prediagnostic.html",
+      "destination": "/contact.html",
+      "permanent": false
+    },
+    {
+      "source": "/de/markt-check.html",
+      "destination": "/de/kontakt.html",
+      "permanent": false
+    },
+    {
+      "source": "/en/export-readiness-check.html",
+      "destination": "/en/contact.html",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "leadr-site.vercel.app"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
+    },
+    {
+      "source": "/(css|js|fonts)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    }
+  ]
+}
