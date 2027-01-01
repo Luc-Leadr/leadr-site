@@ -1241,6 +1241,11 @@ exec(open('v238.py', encoding='utf-8').read())  # v2.38 : relecture native angla
 exec(open('v239.py', encoding='utf-8').read())  # v2.39 : quatrième direction (EN, DE)
 exec(open('v240.py', encoding='utf-8').read())  # v2.40 : positionnement, choix de contact, formulaire simplifié, cas clients
 exec(open('v2401.py', encoding='utf-8').read())  # v2.40.1 : correctif d'urgence, Form.taxi remplace FormSubmit
+exec(open('v241.py', encoding='utf-8').read())  # v2.41 : formulaire structuré pour le traitement des demandes entrantes
+exec(open('v243.py', encoding='utf-8').read())  # v2.43 : prédiagnostic international
+exec(open('v244.py', encoding='utf-8').read())  # v2.44 : accord des deux formulaires
+exec(open('v245.py', encoding='utf-8').read())  # v2.45 : diagnostic sur les adresses de test, demande à copier en cas d'échec
+exec(open('v246.py', encoding='utf-8').read())  # v2.46 : connexions TEST et PRODUCTION, confidentialité alignée sur la v2.40.1
 
 if __name__ == '__main__':
     build()

@@ -596,6 +596,31 @@
       "permanent": true
     },
     {
+      "source": "/prediagnostic",
+      "destination": "/prediagnostic.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/markt-check",
+      "destination": "/de/markt-check.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/prediagnostic.html",
+      "destination": "/de/markt-check.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/prediagnostic",
+      "destination": "/de/markt-check.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/export-readiness-check",
+      "destination": "/en/export-readiness-check.html",
+      "permanent": true
+    },
+    {
       "source": "/de/index.html",
       "destination": "/de/",
       "permanent": true
@@ -604,21 +629,6 @@
       "source": "/en/index.html",
       "destination": "/en/",
       "permanent": true
-    },
-    {
-      "source": "/prediagnostic.html",
-      "destination": "/contact.html",
-      "permanent": false
-    },
-    {
-      "source": "/de/markt-check.html",
-      "destination": "/de/kontakt.html",
-      "permanent": false
-    },
-    {
-      "source": "/en/export-readiness-check.html",
-      "destination": "/en/contact.html",
-      "permanent": false
     }
   ],
   "headers": [
