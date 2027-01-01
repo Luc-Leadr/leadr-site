@@ -13,7 +13,7 @@ def SOCIAL(cls=''):
     return (f'<div class="social {cls}"><a class="soc soc-li" href="{LINKEDIN}" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">{LI_ICON}</a>'
             f'<a class="soc soc-wa" href="{WA}" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">{WA_ICON}</a></div>')
 BOOK = 'https://cal.com/lrohmer/meeting'      # Agenda en ligne de Luc
-FORM_URL = 'https://formsubmit.co/ajax/' + EMAIL   # FormSubmit : envoi des messages vers la boîte de Luc
+FORM_URL = 'https://envoi.invalid/' + EMAIL   # ancienne adresse retirée, voir v2401.py
 LOGO, LOGO_W = 'logo.png', 'logo-blanc.png'     # Remplaçables par les vrais fichiers
 
 NAV = [('vers-la-suisse.html', 'Vers la Suisse'), ('vers-la-france.html', 'Vers la France'),
@@ -1240,6 +1240,7 @@ exec(open('v237.py', encoding='utf-8').read())  # v2.37 : relecture native allem
 exec(open('v238.py', encoding='utf-8').read())  # v2.38 : relecture native anglaise
 exec(open('v239.py', encoding='utf-8').read())  # v2.39 : quatrième direction (EN, DE)
 exec(open('v240.py', encoding='utf-8').read())  # v2.40 : positionnement, choix de contact, formulaire simplifié, cas clients
+exec(open('v2401.py', encoding='utf-8').read())  # v2.40.1 : correctif d'urgence, Form.taxi remplace FormSubmit
 
 if __name__ == '__main__':
     build()
